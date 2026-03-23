@@ -1,0 +1,14 @@
+# Layer parser — Python dependencies
+#
+# The parser spike uses only the Python standard library:
+#   - gzip       (decompress .als files)
+#   - xml.etree  (parse XML)
+#   - json       (output)
+#   - pathlib    (file path handling)
+#   - sys        (CLI args, exit codes)
+#
+# No external packages required for the spike.
+# FastAPI microservice dependencies will be added here when the service is scaffolded.
+
+# Testing
+pytest>=8.0.0
